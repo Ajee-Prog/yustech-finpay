@@ -74,7 +74,7 @@ public class AuthController {
         String token = jwtService.generateToken(authentication);
 
         // return ResponseEntity.ok(
-        // new AuthResponse(token, "Bearer"));
+        // new AuthResponse(token, "Bearer")); //Not compartible with lombok
 
         return ResponseEntity.ok(
                 new AuthResponse(token, "Bearer"));
