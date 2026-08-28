@@ -6,10 +6,6 @@ import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.crypto.password.PasswordEncoder;
-// import org.springframework.web.bind.annotation.PostMapping;
-// import org.springframework.web.bind.annotation.RequestBody;
-// import org.springframework.web.bind.annotation.RequestMapping;
-// import org.springframework.web.bind.annotation.RestController;
 
 import com.yustech.finpay.dto.AuthResponse;
 import com.yustech.finpay.dto.LoginRequest;
@@ -72,9 +68,6 @@ public class AuthController {
                         request.getPassword()));
 
         String token = jwtService.generateToken(authentication);
-
-        // return ResponseEntity.ok(
-        // new AuthResponse(token, "Bearer")); //Not compartible with lombok
 
         return ResponseEntity.ok(
                 new AuthResponse(token, "Bearer"));
